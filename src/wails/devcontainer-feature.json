@@ -1,0 +1,10 @@
+{
+    "id": "wails",
+    "name": "Wails",
+    "version": "1.0.0",
+    "description": "Adds Wails and its dependencies to the devcontainer.",
+    "options": {},
+    "installsAfter": [
+        "ghcr.io/devcontainers/features/go:1"
+    ]
+}
